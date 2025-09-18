@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <title>ToDoN</title>
+</head>
+<body>
+
+    <header>
+        <section class="section-header__items">
+            <button id="create-button">ADD A NEW NOTE</button>
+
+            <article class="create-menu">
+                <div class="menu-content__main">
+                    <input type="text" id="input-card__title" placeholder="Title...">
+                    <textarea id="input-card__content" placeholder="Note..."></textarea>
+                </div>
+                <div class="menu-buttons">
+                    <button id="create-card__confirm">CREATE</button>
+                    <button id="create-card__cancel">CANCEL</button>
+                </div>
+            </article>
+
+            <form action="/search" method="get">
+                <input id="search-input" type="text" name="query" placeholder="#tag, title, keywords...">
+                <button type="button" id="search-button">search</button>
+            </form>
+            <button id="theme-change">theme</button>
+        </section>
+    </header>
+
+    <main>
+
+        <section class="section-filter">
+            <article class="section-filter__buttons">
+                <div class="side-left">
+                    <button id="sort-button">⇅</button>
+                    <button id="filter-button">FILTER</button>
+                </div>
+                <button id="save-button">SAVE</button>
+            </article>
+
+            <article class="categories">
+                <button id="new-category__button">+</button>
+            </article>
+        </section>
+
+        <section class="section-note__boxes">
+
+        </section>
+
+    </main>
+
+</body>
+</html>
